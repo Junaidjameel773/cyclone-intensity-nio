@@ -141,7 +141,11 @@ unzip cyclone_share.zip && cd cyclone_share
 pip install -r requirements.txt
 python evaluate.py          # per-band metrics, lifecycle curves, attention maps
 python check_leakage.py     # the three-way leakage audit
+python check_recall.py      # detection recall at the category thresholds
 ```
+
+The trained checkpoints are also on the Hugging Face Hub, if you only want the
+weights: **[JJ-773/cyclone-intensity-nio](https://huggingface.co/JJ-773/cyclone-intensity-nio)**
 
 ### Test the pipeline with no data at all
 
